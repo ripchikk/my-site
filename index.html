@@ -1,54 +1,65 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <link rel="stylesheet" href="css/style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Марьин_Степан_Сайт</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <title>мой_первый_сайт_Марьин_Степан_П-13</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    
-<div id="wrapper">
-    <header>
-        <a href="index.html" id= "logo"><span class = "pink">Сайт</span> <i>визитка</i></a>
-        <nav id="mainnav">
-    <ul>
-        <li><a href="uslugi.html">Услуги</a></li>
-        <li><a href="o_nas.html">О нас</a></li>
-        <li><a href="clients.html">Клиенты</a></li>
-        <li><a href="contacts.html">Контакты</a></li>
-    </ul>
-</nav>
-    </header>
-   <main>
-  <img src="img/1.jpg" alt="" class="main_img-float">
-  <h1><span class = "pink">Компания</span> мечты</h1>
-  <p>Значимость этих проблем настолько очевидна, что курс на
-     социально-ориентированный национальный проект требует анализа поэтапного и
-     последовательного развития общества. Значимость этих проблем настолько
-     очевидна, что рамки и место обучения кадров требует анализа экономической
-     целесообразности принимаемых изменений. Значимость этих проблем настолько
-     очевидна, что консультация с широким активом проверки влечёт за собой
-     интересный процесс внедрения модернизации направлений прогрессивного
-     развития.</p>
-</main>
+    <!--главное-->
+    <h1 class="title">Марьин Степан<br>
+    <span>Junior верстальщик</span>
+    </h1>
+    <!--блок при помощи Flex-->
+    <div class="main">
+        <div class="main-info">
+            <h3>Пара слов обо мне:</h3>
+            <p>Я начинающий специалист по созданию сайтов. Верстаю простые лендинги, а также сложные    сайты типа магазинов, корпоративных сайтов.</p>
+            <h3>Почему лучше обратиться именно ко мне?</h3>
+        
+            <ul> 
+                <li>Верстка HTML/CSS/JS</li>
+                <li>Всегда соблюдаю сроки</li>
+                <li>Всегда на связи</li>
+                <li>Всегда проверяю</li>
+                <li>Валидность кода</li>
+            </ul>
+            
+            <a href="#" style="text-decoration: none;" class="custom-link">Посмотреть мои работы</a>
+        </div>
+        <img src="img/undraw_website-visitors_qy9c.svg" alt="картинка">
+    </div>
+ 
+        <div class="block-2">
+    <img class="main-img" src="img/undraw_web-design-showcase_6t2l.svg" alt="картинка">
+        <div class="main-info">
+            
+            <h3>Контакты:</h3>
+            <img width="20px" src="img/free-icon-maps-and-flags-447031.png" alt="Адрес"> 454000, Челябинск, ул. Кирова, 159 (БЦ "Челябинск-Сити")<br>
+            <img width="20px" src="img/iconemail.png" alt="Email"> ytchbaranovyrkieb@email.ru<br>
+            <img width="20px" src="img/phone.png" alt="Телефон"> +7 (999) 123-45-67
+
+            <p>Проезд транспортом до остановки «Площадь Революции» или «Законодательное собрание»:<br>
+                
+                <br><strong>Автобус:</strong> 2, 4, 18, 64 <br>
+
+                <strong>Троллейбус:</strong> 10, 16, 19 <br>
+
+                <strong>Маршрутное такси:</strong> 3, 22, 54, 92, 112
+            </p>
+            
+        </div>
 </div>
-
-
-
-<footer>
-<p class="footer__block">Написать нам &#9650</p>
-<p class="footer__block">&copy; Новая компания</p>
-<div class="footer__icons">
-    <a href="https://ok.ru" target="_blank"><img src="img/ok.png" alt="" class="footer__img"></a>
-    <a href="https://vk.com" target="_blank"><img src="img/vk.png" alt="" class="footer__img"></a>
-    <a href="https://mail.ru" target="_blank"><img src="img/mailru.png" alt="" class="footer__img"></a>
-</div>      
-</footer>
-
+    
+    <!--форма заявки-->
+    <div class="form">
+        <h2>Заказать верстку сайта</h2>
+        <input type="text" placeholder="Ваше имя">
+        <input type="tel" placeholder="Ваш телефон">
+        <input type="email" placeholder="Ваш e-mail">
+        <button>Отправить</button>
+    </div>
 
 </body>
-</html>
+</html> 
