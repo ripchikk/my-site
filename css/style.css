@@ -1,100 +1,279 @@
 body {
-    background-color: #d389007a;
-    font-family: 'Times New Roman', Times, serif;
-}
-.title {
-    padding: 30px;
-    text-align: center;
-    font-size: 50px;
-}
-
-.title span {
-    color: rgb(131, 70, 0);
-    font-size: 50px;
-}
-
-.main {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.main img {
-    max-width: 500px;
-}
-
-.main-img {
-    max-width: 350px;
-    margin-right: 100px;
-}
-
-.main-info {
-    max-width: 600px;
-}
-
-.main-info ul {
-    padding-left: 17px;
-}
-
-.main-info a {
-    font-size: 20px;
-    color: rgb(131, 70, 0);
-    font-weight: bold;
+    background-color: #380577;
+    color: white;
+    font-family: 'Nunito', 'Verdana', 'Arial', 'Helvetica', sans-serif;
 }
 
 
-.form{
-    max-width: 420px;
-    margin: 50px auto;
-    display: flex;
-    flex-direction: column;
+.main_img-float {
+    width: 550px;
+    margin-right: 40px;
+    float: left;
+    border-radius: 8px;
 }
 
-.form h2 {
-    text-align: center;
-    font-size: 35px;
-}
 
-.form input {
-    padding: 10px;
-    font-size: 10px;
-    border-radius: 40px;
-    margin-bottom: 10px;
-    border: rgb(150, 85, 0, 0.568) 2px solid;
-    font-style: italic;
-}
 
-.form button {
-    background-color: #faa018;
-    font-size: 30px;
-    border-radius: 40px;
-    margin-bottom: 10px;
-    border: rgba(150, 85, 0, 0.568) 2px solid;
-    color: rgb(248, 246, 240);
-    font-family: 'Times New Roman', Times, serif;
+* {
+    margin:0;
+    padding: 0;
 }
-
-.form button:hover {
-    background-color: #a36700;
-    
+html,body {
+  height: 100%;
 }
-
-.text-color{
-    color: #f59e0b;
+header, main, footer {
+    border: black solid 0px;
+    width: 1040px;
+    margin: 0 auto;
 }
-
-.block-2 {
-    display: flex;
-    justify-content: center; 
-    max-width: 1100px;
-    margin: 50px auto;       /* Центрирует сам блок на странице и делает отступы сверху/снизу */
-}
-
-/* Картинка во втором блоке */
-.main-img { 
-    max-width: 350px; 
+#wrapper{
+    min-height: 100%;
+    height: auto !important;
+    height: 100%;
     width: 100%;
-    height: auto;            /* Сохраняет пропорции картинки при изменении размеров */
+}
+header{
+    height:120px;
+}
+main{
+    padding-bottom: 100px;
+}
+footer{   
+    margin: -100px auto 0;
+    position: relative;
+    height: 100px;
+}
+
+/*задание4*/
+
+#panorama {
+    width: 100%;
+    height: 150px;
+    background: url(../img/2.jpg) no-repeat center 70%;
+    background-size: cover; /*масштабирование фона*/
+}
+
+.services_img {
+    width: 240px;
+    height: auto;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.services__item {
+    width: 240px;
+    margin-left: 40px;
+    margin-right: 40px;
+    float: left;
+}
+
+.services {
+    margin-top: 40px;
+    display: flow-root; 
+}
+
+.services__item h2 {
+    color: #ff00ff;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.services__item p {
+    font-size: 0.85rem; 
+    line-height: 1.4;
+    margin-bottom: 5px;
+}
+
+.services__item .more-link a {
+    color: #ff1414;
+    text-decoration: underline;
+}
+
+.services__item h2 .white-text {
+  color: #ffffff;
+}
+
+/*задание 5*/
+.team-section {
+  max-width: 800px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+/* Стили для заголовка */
+.team-section h2 {
+  color: #ffffff; 
+  font-size: 24px; 
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.team-section h2 .pink-text {
+  color: #ff00ff; 
+}
+
+.team-img {
+    width: 550px;
+}
+
+.team-desc {
+  color: #ffffff; 
+  font-size: 15px; 
+  line-height: 20px; 
+  text-align: justify; 
+  margin-top: 10px;
 } 
 
+/* contacts задание 6*/
+.contacts-section {
+  max-width: 600px;
+  margin: 50px auto;
+  text-align: center; 
+}
 
+
+.contacts-item {
+  margin-bottom: 25px; 
+}
+
+
+.contacts-section h3 {
+  color: #ffffff; 
+  font-size: 18px; 
+  text-transform: uppercase; 
+  margin-bottom: 5px; 
+}
+
+.contacts-section .pink-link {
+  color: #ff00ff; 
+  font-size: 16px;
+  text-decoration: none; 
+  display: block; 
+  margin-bottom: 3px;
+}
+
+.contacts-section .pink-text {
+  color: #ff00ff;
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.contacts-action {
+  margin-top: 35px;
+}
+
+/* НАПИСАТЬ НАМ */
+.contacts-section .write-us-btn {
+  color: #ffffff;
+  font-size: 18px;
+  text-transform: uppercase;
+  text-decoration: underline; 
+}
+
+
+
+
+/*задание 7*/
+
+
+.nashi {
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+.clients-grid {
+  display: flex;
+  justify-content: space-between; 
+}
+
+.client-logo {
+  width: 300px; 
+  height: 300px;
+  border-radius: 15px;
+  display: block;
+  margin: 0 auto 15px; 
+}
+
+
+.services__img {
+    width: 240px;
+    height: auto; 
+    display: block;
+    margin-bottom: 15px;
+}
+
+
+/*практическая работа 2*/
+#logo {
+  text-transform: uppercase;
+  text-decoration: none;
+  color:#fff;
+  font-weight: bold;
+  line-height: 100px;
+  font-size: 24px;
+}
+
+.pink {
+  color: rgb(255, 1, 213);
+}
+
+.footer__block {  
+  display: inline-block;
+  width: 335px;
+  text-transform: uppercase;
+}
+
+.footer__icons {  
+  display: inline-block;
+  width: 335px;
+  text-align: right; 
+}
+
+.footer__img {
+  width: 50px;
+  margin-left: 10px; 
+}
+
+h1, h2 {
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 20px; 
+}
+
+/*практическая 4*/
+table {
+  border: 5px solid #f60ad5;
+  border-collapse: collapse;
+}
+
+td, th {
+  border: 2px solid white;
+}
+
+.price th:first-child{
+    width: 10%;
+}
+
+.price th:nth-child(2), .price th:last-child{
+    width: 15%;
+}
+
+.price th, .price td {
+    padding: 10px;
+}
+
+.price th:not(.service-desc), 
+.price td:not(.service-desc) {
+    text-align: center;
+}
+
+.price tr:nth-child(even) {
+  background-color: #551494;
+}
+
+caption {
+  text-align: left;
+}
